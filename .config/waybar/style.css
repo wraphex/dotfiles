@@ -1,0 +1,132 @@
+@import "./colors.css";
+
+* {
+    font-family: "JetBrainsMono Nerd Font Propo";
+    font-size: 16px;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+window#waybar {
+    background: @background;
+    margin-left: 6;
+}
+
+#cpu:hover,
+#network:hover,
+#bluetooth:hover,
+#pulseaudio:hover,
+#pulseaudio.microphone:hover,
+#pulseaudio.sink-muted:hover,
+#backlight:hover {
+    opacity: 0.5;
+}
+
+#clock,
+#mpris,
+#tray,
+#privacy,
+#network,
+#bluetooth,
+#pulseaudio,
+#pulseaudio.microphone,
+#backlight,
+#battery {
+    color: @foreground;
+    padding: 6px 0;
+}
+
+#taskbar,
+#tray,
+#clock {
+    background-color: @container;
+    border-radius: 16px;
+    margin: 6px 0;
+}
+
+#workspaces button {
+    color: @foreground;
+    padding: 6px 0;
+}
+#workspaces button.active {
+    color: @cl-active;
+}
+
+#taskbar button.active {
+    background-color: @cl-active;
+}
+
+#privacy {
+    margin: 4px;
+    color: @cl-warning;
+}
+
+#mpris {
+    color: @cl-warning;
+}
+
+#network.disabled {
+    color: @cl-disabled;
+}
+#network.wifi {
+    color: @cl-connected;
+}
+#network.ethernet {
+    color: @cl-connected;
+}
+
+#bluetooth.disabled {
+    color: @cl-disabled;
+}
+#bluetooth.connected {
+    color: @cl-connected;
+}
+
+#pulseaudio.sink-muted:not(.microphone) {
+    color: @cl-disabled;
+}
+#pulseaudio.microphone.source-muted {
+    color: @cl-disabled;
+}
+
+#battery.plugged {
+    color: @cl-connected;
+}
+#battery.charging {
+    color: @cl-active;
+}
+#battery.critical {
+    color: @cl-warning;
+}
+
+tooltip {
+    background: @background;
+    border: 1px solid @foreground;
+}
+tooltip * {
+    color: @foreground;
+    margin: 2px;
+    background: @background;
+}
+
+#pulseaudio-slider,
+#backlight-slider {
+    min-height: 80px;
+}
+
+#pulseaudio-slider slider,
+#backlight-slider slider {
+    background: transparent;
+}
+
+#pulseaudio-slider trough,
+#backlight-slider trough {
+    min-width: 8px;
+}
+
+#pulseaudio-slider highlight {
+    background: @cl-warning;
+}
+#backlight-slider highlight {
+    background: @foreground;
+}
