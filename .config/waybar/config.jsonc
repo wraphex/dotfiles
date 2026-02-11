@@ -16,7 +16,6 @@
     "privacy",
     "mpris",
     "tray",
-    "systemd-failed-units",
     "network",
     "bluetooth",
     "pulseaudio#microphone",
